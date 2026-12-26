@@ -1,0 +1,252 @@
+
+.create-project-page {
+  min-height: 100vh;
+  background: #F8FAFC;
+  padding: 45px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.create-project-card {
+  width: 100%;
+  max-width: 760px;
+  background: #FFFFFF;
+  padding: 38px 42px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(23, 43, 77, 0.08);
+}
+
+.back-button {
+  background: transparent;
+  border: none;
+  color: #2563EB;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.back-button:hover {
+  color: #172B4D;
+}
+
+.create-project-heading {
+  margin-bottom: 30px;
+}
+
+.create-project-label {
+  color: #14B8A6;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.create-project-heading h1 {
+  color: #172B4D;
+  font-size: 30px;
+  margin: 9px 0;
+}
+
+.create-project-heading p {
+  color: #64748B;
+  font-size: 14px;
+  margin: 0;
+}
+
+.create-project-page .form-group {
+  margin-bottom: 23px;
+}
+
+.create-project-page label {
+  display: block;
+  color: #1E293B;
+  font-size: 14px;
+  font-weight: 650;
+  margin-bottom: 9px;
+}
+
+.create-project-page input,
+.create-project-page textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #CBD5E1;
+  border-radius: 9px;
+  font-size: 14px;
+  color: #1E293B;
+  background: #FFFFFF;
+  outline: none;
+  box-sizing: border-box;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.create-project-page input:focus,
+.create-project-page textarea:focus {
+  border-color: #2563EB;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.create-project-page textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.members-section {
+  margin-top: 32px;
+  padding-top: 25px;
+  border-top: 1px solid #E2E8F0;
+}
+
+.members-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.members-heading h3 {
+  color: #172B4D;
+  font-size: 17px;
+  margin: 0 0 5px;
+}
+
+.members-heading p {
+  color: #64748B;
+  font-size: 13px;
+  margin: 0;
+}
+
+.members-heading span {
+  color: #64748B;
+  background: #F1F5F9;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+}
+
+.member-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.member-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+.remove-member {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 8px;
+  background: #FEF2F2;
+  color: #DC2626;
+  font-size: 21px;
+  cursor: pointer;
+}
+
+.remove-member:hover {
+  background: #FEE2E2;
+}
+
+.add-member-button {
+  border: none;
+  background: transparent;
+  color: #2563EB;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 8px 0;
+}
+
+.add-member-button:hover {
+  color: #172B4D;
+}
+
+.leader-info {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 28px;
+}
+
+.leader-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #DBEAFE;
+  color: #2563EB;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.leader-info strong {
+  color: #172B4D;
+  font-size: 14px;
+}
+
+.leader-info p {
+  color: #64748B;
+  font-size: 12px;
+  margin: 4px 0 0;
+}
+
+.create-project-button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px;
+  border: none;
+  border-radius: 9px;
+  background: #2563EB;
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.create-project-button:hover {
+  background: #1D4ED8;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .create-project-page {
+    padding: 20px 12px;
+  }
+
+  .create-project-card {
+    padding: 25px 20px;
+  }
+
+  .create-project-heading h1 {
+    font-size: 25px;
+  }
+
+  .member-row {
+    flex-wrap: wrap;
+  }
+
+  .member-row input {
+    flex-basis: 100%;
+  }
+
+  .remove-member {
+    margin-top: -5px;
+  }
+}

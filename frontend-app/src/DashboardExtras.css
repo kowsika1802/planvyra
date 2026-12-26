@@ -1,0 +1,7 @@
+/* Logo only. All other colours come from your original App.css */
+.sidebar .brand-home { flex: 1; min-width: 0; display: flex; align-items: center; padding: 0; background: transparent; border: none; cursor: pointer; text-align: left; }
+.sidebar .brand-home > * { zoom: 0.8; pointer-events: none; }
+
+/* White text, and a light ring so the icon box shows on the navy sidebar */
+.sidebar .brand-home, .sidebar .brand-home * { color: #fff !important; }
+.sidebar .brand-home > * > :first-child { box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.45); border-radius: 12px; }

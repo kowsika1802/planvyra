@@ -1,0 +1,37 @@
+/* Colours: navy #172b4d, blue #2563eb, teal #0f9488 */
+.settings { box-sizing: border-box; width: 100%; min-height: 100vh; margin: 0; padding: 32px max(16px, calc((100% - 720px) / 2)); background: #f8fafc; color: #172b4d; text-align: left; }
+.settings * { box-sizing: border-box; }
+
+.settings > a { color: #2563eb; font-size: 14px; font-weight: 600; text-decoration: none; }
+.settings h1 { margin: 16px 0 24px; font-size: 30px; color: #172b4d; }
+.settings h2 { margin: 0 0 16px; font-size: 17px; color: #172b4d; }
+.settings h3 { margin: 24px 0 8px; font-size: 14px; color: #172b4d; }
+.settings p { color: #64748b; }
+
+.settings section { margin-bottom: 20px; padding: 24px; background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; box-shadow: 0 6px 20px rgba(23, 43, 77, 0.06); }
+
+.settings form { display: grid; gap: 14px; }
+.settings label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
+.settings input, .settings textarea { width: 100%; padding: 10px 12px; font: inherit; font-weight: 400; color: #172b4d; background: #fff; border: 1px solid #cbd5e1; border-radius: 10px; }
+.settings input:focus, .settings textarea:focus { outline: none; border-color: #2563eb; box-shadow: 0 0 0 3px #dbeafe; }
+
+.settings button { justify-self: start; padding: 8px 16px; font: inherit; font-size: 14px; font-weight: 600; color: #172b4d; background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; cursor: pointer; }
+.settings button:hover { background: #f1f5f9; }
+.settings button[type="submit"] { color: #fff; background: #2563eb; border-color: #2563eb; }
+.settings button[type="submit"]:hover { background: #1d4ed8; }
+.settings button.danger { color: #dc2626; border-color: #fecaca; }
+.settings button.danger:hover { background: #fef2f2; }
+
+.settings ul { list-style: none; margin: 0; padding: 0; }
+.settings li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #f1f5f9; }
+.settings li:last-child { border-bottom: none; }
+.settings li span { font-weight: 600; overflow-wrap: anywhere; }
+.settings small { display: block; font-weight: 400; color: #64748b; }
+.settings em { padding: 4px 12px; font-size: 12px; font-style: normal; font-weight: 700; color: #0f9488; background: #ccfbf1; border-radius: 999px; }
+
+.settings-message { padding: 12px 16px; background: #ccfbf1; border-radius: 10px; }
+.settings p.settings-message { color: #115e59; }
+
+/* Small button on the dashboard */
+.settings-link { position: fixed; right: 16px; bottom: 16px; z-index: 1000; padding: 6px 12px; font-size: 12px; font-weight: 600; color: #2563eb; background: #fff; border: 1px solid #dbeafe; border-radius: 999px; box-shadow: 0 4px 12px rgba(23, 43, 77, 0.12); text-decoration: none; }
+.settings-link:hover { background: #dbeafe; }
